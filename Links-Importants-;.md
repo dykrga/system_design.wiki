@@ -1,0 +1,1 @@
+https://hackernoon.com/design-to-shine-how-to-ace-your-next-system-design-interview-2282bbf45c40
